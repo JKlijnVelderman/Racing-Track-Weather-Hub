@@ -1,0 +1,21 @@
+{
+  "name": "racing-track-weather-hub",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JKlijnVelderman/Racing-Track-Weather-Hub.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JKlijnVelderman/Racing-Track-Weather-Hub/issues"
+  },
+  "homepage": "https://github.com/JKlijnVelderman/Racing-Track-Weather-Hub#readme"
+}
