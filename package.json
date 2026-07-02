@@ -17,5 +17,9 @@
   "bugs": {
     "url": "https://github.com/JKlijnVelderman/Racing-Track-Weather-Hub/issues"
   },
-  "homepage": "https://github.com/JKlijnVelderman/Racing-Track-Weather-Hub#readme"
+  "homepage": "https://github.com/JKlijnVelderman/Racing-Track-Weather-Hub#readme",
+  "dependencies": {
+    "lucide-react": "^1.22.0",
+    "react-query": "^3.39.3"
+  }
 }
